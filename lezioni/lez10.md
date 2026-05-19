@@ -296,20 +296,20 @@ CHECK DELLA TAVOLA
 -> VEDI FOTO 31/03/2026 18.31
 
 INDICA LE AREE DELLA TAVOLA DEI VALORI SONO INTERESSATI DALLE OPERAZIONI SEGUENTI:
-
-1. apporto di immobilizzazioni tecniche da parte di soci : 6 , 3;
-2. incasso di crediti verso clienti: 1, 2;
-3. pagamento di debiti verso i fornitori: 1, 8;
-4. conversione di obbligazioni in azioni: 6, 7;
-5. vendita di immobilizzazioni tecniche con minusvalenza: 1,3,5;
-6. vendita di partecipazioni con plusvalenza: 3, 1, 11;
-7. stralcio di crediti in quanto inesigibili: 2, 1, 5;
-8. incasso di crediti verso clienti, con perdita 1,2,5;
-9. pagamento di una rata di mutuo, comprensiva di oneri finanziari 1,7,5;
-10. incasso di un fitto attivo 1, 10;
-11. incasso di dividendi da partecipazioni 1, 10;
-12. pagamento di un anticipo per software 1, 3;
-13. emissione di obbligazioni sotto la pari;
-14. aumento di capitale sociale sopra la pari 6, 1;
-15. acquisto di partecipazioni sopra la pari;
-
+| N | AREEE | A1 | A2 | A3 |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| 1 | Apporto di immobilizzazioni tecniche da parte dei soci | 6 | 3 | |
+| 2 | Incasso di crediti verso clienti | 1 | -2 | |
+| 3 | pagamento di debiti verso i fornitori |-1|-8| |
+| 4 | conversionei di obbligazioni in azioni |6|-7| |
+| 5 | vendita di immobilizzazioni tecniche con minusvalenza | 1 | -3 | 5 |
+| 6 | vendita di partecipazioni con plusvalenza | 1 | -3 | 10 |
+| 7 | stralcio di crediti in quanto inesigibili | -2 | 5 |  |
+| 8 | incasso di crediti verso clienti, con perdita | 1 | -2 | 5 |
+| 9 | pagamento di una rata di mutuo, comprensiva di oneri finanziari | -1 | -7 | 5 |
+| 10 | incasso di un fitto attivo | 1 | 10 | |
+| 11 | incasso di dividendi da partecipazioni | 1 | 10 | |
+| 12 | pagamento di un anticipo per software | -1 | 3 | |
+| 13 | emissione di obbligazioni sotto la pari | 7 | 1 | 5 |
+| 14 | aumento di capitale sociale sopra la pari | 1 | 6 | |
+| 15 | acquisto di partecipazioni sopra la pari | 1 | 3 | |
